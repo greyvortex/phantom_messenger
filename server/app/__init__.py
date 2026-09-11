@@ -1,0 +1,1 @@
+"""Phantom Messenger FastAPI service."""
